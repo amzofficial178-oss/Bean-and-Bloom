@@ -1,0 +1,6 @@
+{
+  "name": "Bean & Bloom",
+  "description": "Artisanal specialty coffee bar & bakery featuring a scroll-interactive 3D espresso experience, seasonal menu, opening hours, and pickup ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
